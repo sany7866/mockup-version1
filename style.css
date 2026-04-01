@@ -1,0 +1,35 @@
+/* ===================== RESET / BASIC STYLES ===================== */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+body { background-color: #f9f9f9; color: #333; line-height: 1.6; }
+
+/* ===================== HEADER ===================== */
+.header { display: flex; justify-content: space-between; align-items: center; padding: 15px 30px; background-color: #25D366; color: white; }
+.header .logo { display: flex; align-items: center; gap: 10px; }
+.header nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: bold; transition: 0.3s; }
+.header nav a:hover { text-decoration: underline; }
+
+/* ===================== HERO ===================== */
+.hero { text-align: center; padding: 80px 20px; background-color: #128C7E; color: white; }
+.hero h1 { font-size: 2.5rem; margin-bottom: 20px; }
+.hero p { font-size: 1.2rem; margin-bottom: 30px; }
+.hero .btn { background-color: #25D366; color: white; padding: 12px 25px; border: none; border-radius: 6px; font-size: 1rem; cursor: pointer; text-decoration: none; transition: 0.3s; }
+.hero .btn:hover { background-color: #128C7E; }
+
+/* ===================== TOOLS CARDS ===================== */
+.tools { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 50px 20px; }
+.tools .card { background-color: white; border-radius: 10px; width: 220px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); padding: 20px; transition: transform 0.3s, box-shadow 0.3s; }
+.tools .card:hover { transform: translateY(-5px); box-shadow: 0 8px 15px rgba(0,0,0,0.2); }
+.tools .card img { width: 100px; height: 100px; object-fit: contain; margin-bottom: 15px; }
+.tools .card h3 { margin-bottom: 10px; }
+.tools .card a.btn { display: inline-block; margin-top: 10px; background-color: #25D366; color: white; padding: 8px 15px; border-radius: 5px; text-decoration: none; transition: 0.3s; }
+.tools .card a.btn:hover { background-color: #128C7E; }
+
+/* ===================== FOOTER ===================== */
+footer { text-align: center; padding: 20px; background-color: #25D366; color: white; margin-top: 50px; }
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 768px) {
+  .header { flex-direction: column; align-items: flex-start; }
+  .header nav { margin-top: 10px; }
+  .tools { flex-direction: column; align-items: center; }
+}
